@@ -1,0 +1,18 @@
+:root{--paper:#F0F3F2;--card:#FCFDFC;--navy:#29323A;--ink:#1B2025;--soft:#59626A;--rule:#D1D8D7;--red:#C8412F;--brass:#97680F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+header img{width:72px;height:72px;border-radius:16px;box-shadow:0 4px 14px rgba(42,49,56,.25)}
+h1{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;font-weight:800;color:var(--navy);font-size:clamp(19px,5.6vw,26px);word-break:keep-all;line-height:1.35;margin:0}
+h1 small{display:block;font-family:inherit;font-size:13px;color:var(--brass);letter-spacing:.1em}
+h2{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;font-weight:800;color:var(--navy);font-size:20px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;margin:20px 0 4px}
+.lead{font-size:16px}
+section.card,.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:4px 18px}
+ol,ul{padding-left:1.4em}
+a{color:var(--navy)}
+.mail{font-weight:700;color:var(--red)}
+footer{margin-top:48px;font-size:12px;color:var(--soft)}
+body{background-image:linear-gradient(rgba(41,50,58,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(41,50,58,.05) 1px,transparent 1px);background-size:16px 16px}
+.stripe{height:8px;margin:0 0 24px;border-radius:4px;background:linear-gradient(90deg,#2B8656 0 33.3%,#F0C02E 33.3% 66.6%,#C8412F 66.6%)}
